@@ -45,7 +45,7 @@ I'm curious about the world of technology and always eager to discover new ideas
 
 ---
 
-## ✨ My Approach to Growth
+## 🌱 My Approach to Growth
 
 - Learning by building and experimenting.
 - Connecting theoretical knowledge with practical applications.
@@ -54,7 +54,7 @@ I'm curious about the world of technology and always eager to discover new ideas
 
 ---
 
-## ✨ Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
 
