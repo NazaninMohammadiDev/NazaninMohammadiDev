@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:142B4A,100:243B70&height=190&section=header&text=Nazanin%20Mohammadi&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=COMPUTER%20ENGINEERING%20STUDENT&descSize=16&descAlignY=65&descColor=8BE9FD" width="100%" />
@@ -85,4 +85,3 @@ More projects coming soon...
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:243B70,50:142B4A,100:0B1020&height=90&section=footer" width="100%" />
 
 </div>
-```
