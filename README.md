@@ -1,3 +1,4 @@
+
 md
 <div align="center">
 
@@ -13,7 +14,7 @@ md
 
 ---
 
-## About Me
+## 👩🏻‍💻 About Me
 
 I'm Nazanin, a Computer Engineering student interested in understanding technology from the ground up.
 
@@ -23,7 +24,7 @@ My curiosity goes beyond coding — I'm fascinated by science, logic, and the en
 
 ---
 
-## Technical Skills
+## 💻 Technical Skills
 
 <div align="center">
 
@@ -37,21 +38,21 @@ My curiosity goes beyond coding — I'm fascinated by science, logic, and the en
 
 ---
 
-## Areas of Interest
+## 🧠 Areas of Interest
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Computer Science
+### 💻 Computer Science
 - Software Development
-- Algorithms
+- Mathematical & Logical Thinking
 - Problem Solving
 
 </td>
 <td width="50%" valign="top">
 
-### Computer Engineering
+### ⚙️ Computer Engineering
 - Computer Architecture
 - Hardware
 
@@ -60,14 +61,14 @@ My curiosity goes beyond coding — I'm fascinated by science, logic, and the en
 <tr>
 <td width="50%" valign="top">
 
-### Emerging Technologies
+### 🚀 Emerging Technologies
 - Artificial Intelligence
 - Quantum Computing
 
 </td>
 <td width="50%" valign="top">
 
-### Science & Exploration
+### 🔭 Science & Exploration
 - Mathematics
 - Physics
 - Aerospace
@@ -78,7 +79,7 @@ My curiosity goes beyond coding — I'm fascinated by science, logic, and the en
 
 ---
 
-## Current Journey
+## 🌱 Current Journey
 
 - Strengthening my Computer Science foundations
 - Exploring front-end development
@@ -87,7 +88,7 @@ My curiosity goes beyond coding — I'm fascinated by science, logic, and the en
 
 ---
 
-## Featured Projects
+## ✨ Featured Projects
 
 **Projects coming soon...**
 
@@ -95,7 +96,7 @@ Currently building and improving my portfolio.
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
