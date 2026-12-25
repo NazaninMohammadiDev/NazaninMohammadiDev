@@ -36,7 +36,6 @@ I'm curious about the world of technology and always eager to discover new ideas
 </div>
 ![CSS Grid](https://img.shields.io/badge/CSS_Grid-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Flexbox](https://img.shields.io/badge/Flexbox-1572B6?style=for-the-badge&logo=css3&logoColor=white)
----
 
 ## 🧭 Areas of Interest
 
